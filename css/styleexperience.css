@@ -1,0 +1,134 @@
+html {
+    background-color: white;
+}
+
+/*HEADER*/
+
+header {
+    background-color: rgb(187, 185, 185);
+    border-style: solid;
+    border-color: rgb(83, 82, 82);
+}
+
+h1 {
+    color: white;
+    text-align:center;
+}
+
+nav{
+    display: flex;
+    text-align: center;
+    font-size: 130%;
+    padding-bottom: 8px;
+    justify-content: space-evenly;
+}
+
+nav a:hover{
+background-color: grey;
+}
+
+a {
+  color: white;
+  font-weight: bold;
+}
+
+.Home { 
+    border-style: solid;
+    border-width: 2px;
+    border-color: white;
+    border-radius: 10px;
+    padding: 5px 10px;
+}
+
+.Aboutme {
+    border-style: solid;
+    border-width: 2px;
+    border-color: white;
+    border-radius: 10px;
+    padding: 5px 10px;
+}
+
+.Experience {
+    border-style: solid;
+    border-width: 2px;
+    border-color: white;
+    border-radius: 10px;
+    padding: 5px 10px;
+}
+
+.logo {
+    display: flex;
+    position: absolute;
+    width: 80px;
+    height: 80px;
+    border-radius: 40px;
+    padding-left: 10px; 
+}
+
+/*BODY*/
+
+.experience-h2 {
+    display: block;
+    font-size: 30px;
+    color: white;
+    background-color: rgb(187, 185, 185);
+    border-style: solid;
+    border-color: rgb(83, 82, 82);
+    border-radius: 40px;
+    padding: 10px;
+}
+
+.experience-h {
+    display: inline-block;
+    font-size: 20px;
+    color: white;
+    background-color: rgb(105, 49, 52);
+    padding: 10px;
+    border-style: dotted;
+    border-color: white;
+    border-radius: 40px;
+    padding-right: 100px;
+}
+
+.experience-p {
+    display: inline-block;
+    font-size: 20px;
+    padding-left: 30px;
+}
+
+/*FOOTER*/
+
+.index-footer {
+    font-size: 140%;
+    color: black;
+    background-color: rgb(187, 185, 185);
+    border-style: solid;
+    border-color: rgb(83, 82, 82);
+    margin-top: 70px;
+    padding: 10px;
+}
+
+.footer-contact { 
+    display:flex; 
+    justify-content: space-between;
+    color: black; 
+    font-weight: 100; 
+    text-decoration: none; 
+}
+
+.contact {
+    color: black;
+    font-weight:normal;
+    text-decoration: none;
+}
+
+ .footer-contact a:hover {
+    text-decoration: underline white 2px; 
+    border-radius: 20px; 
+}
+
+.copyright {
+    display: flex;
+    justify-content: flex-end;
+    margin-left: 1230px;
+}
