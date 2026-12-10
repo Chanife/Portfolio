@@ -15,6 +15,12 @@ h1 {
     text-align:center;
 }
 
+#greeting {
+    color: black;
+    margin-left: 3%;
+    font-size: 220%;
+}
+
 nav{
     display: flex;
     text-align: center;
@@ -63,6 +69,10 @@ a {
     height: 80px;
     border-radius: 40px;
     padding-left: 10px; 
+}
+
+.burger-btn {
+    display: none;
 }
 
 /*BODY*/
@@ -199,6 +209,114 @@ a {
     margin-left: 1230px;
 }
 
-/* @media(max-width < 900px){
-    DO THIS
-} */
+/*DESIGN*/ 
+
+.header2 {
+    display: flex;
+    justify-content: space-between;
+    flex-direction: row-reverse;
+    margin-left: 3%;
+    margin-right: 3%;
+    margin-top: 1%;
+}
+
+.darklight {
+    display: flex;
+    margin-right: 30px;
+    margin-top: 20px;
+}
+
+.dark-mode {
+    background-color: black;
+    color: white;
+    header {
+        background-color: rgb(44, 43, 43);
+    }
+    .index-footer {
+        background-color: rgb(44, 43, 43);
+        color: white; 
+    }
+
+    .contact {
+        color: white;
+    }
+    
+    .sections {
+        a {
+            color: white;
+        }
+        color: white;
+    }
+
+    #greeting {
+        color: white;
+    }
+
+    #copyright {
+        color: white;
+    }
+
+    .Me-1 {
+        border-color: rgb(83, 82, 82);
+    }
+}
+
+/*PHONE and TABLET*/
+
+@media (max-width: 768px) {
+
+    .home-page-info {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .sections {
+        flex-direction: column;
+        align-items: center;
+        gap: 25px;
+    }
+
+    .aboutme-section,
+    .experience-section,
+    .contact-section {
+        width: 90%;
+        max-width: 400px;
+    }
+
+    .explanation {
+        width: 90%;
+        max-width: 700px;
+        height: auto;
+        margin: 0 auto;
+    }
+
+    .Me-1 {
+        width: 80%;
+        max-width: 350px;
+        height: auto;
+        margin: 20px auto;
+    }
+
+    .burger-btn {
+        display: block;
+        font-size: 2rem;
+        background: none;
+        border: none;
+        color: white;
+        margin-left: 90%;
+        cursor: pointer;
+    }
+
+    nav {
+        display: none;
+        flex-direction: column;
+        gap: 10px;
+        align-items: center;
+        padding-bottom: 15px;
+    }
+
+    nav.show {
+        display: flex;
+    }
+
+}

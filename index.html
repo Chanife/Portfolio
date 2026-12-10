@@ -3,25 +3,43 @@
 
   <head>
     <link href="css/styleindex.css" rel="stylesheet" />
+    
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>My Portfolio</title>
   </head>
 
   <header>
+
     <h1>
       <img src="images/logo.png" class="logo" />
       My Portfolio
     </h1>
-    <nav>
-      <a href="index.html" class="Home"> Home </a>
-      <a href="aboutme.html" class="Aboutme"> About me </a>
-      <a href="experience.html" class="Experience"> Experience </a>
+
+    <header class="burger-btn" onclick="toggleMenu()"> ☰ </header>
+
+    <nav id="mobile-nav">
+    <a href="index.html" class="Home">Home</a>
+    <a href="aboutme.html" class="Aboutme">About me</a>
+    <a href="experience.html" class="Experience">Experience</a>
     </nav>
+
   </header>
 
   <body>
-    <h2 class="introduction"> What you can find </h2>
+    <div class="header2"> 
+      <div class="darklight"> 
+        <button onclick="darklightFunction()"> Dark/Light mode </button>
+      </div>
+
+      <div> 
+        <p id="countdownText">Loading... </p>
+      </div>
+    </div>
+
+    <h2 id="greeting"></h2>
+
+    <h3 class="introduction"> What you can find </h3>
 
     <div class="home-page-info">
       <div>
@@ -44,17 +62,17 @@
       <div class="aboutme-section">
         <a href="aboutme.html" class="sectionlink"> About me </a>
         <img src="images/overmij.jpg" class="section-fotos" />
-        <p4> Things about me; such as hobby's and how I work </p4>
+        <p2> Things about me; such as hobby's and how I work </p2>
       </div>
       <div class="experience-section">
         <a href="experience.html" class="sectionlink"> Experience </a>
         <img src="images/ervaring.jpg" class="section-fotos" />
-        <p2> Here you can learn more about my experience </p2>
+        <p3> Here you can learn more about my experience </p3>
       </div>
       <div class="contact-section">
         <a href="contact.html" class="sectionlink"> Contact </a>
         <img src="images/projecten.jpg" class="section-fotos" />
-        <p3> Want to contact me? Here you can </p3>
+        <p4> Want to contact me? Here you can </p4>
       </div>
     </div>
 
@@ -64,11 +82,14 @@
           <a href="contact.html" class="contact"> Contact Me </a>
         </div>
         <div>
-          <p5> Copyright © 2026 Hanife Chatzi </p6>
+          <p5 id="copyright"> Copyright © 2026 Hanife Chatzi </p5>
         </div>
       </div>
     </footer>
     
+    <script src="index.js"> </script>
+    <script src="all.js"></script>
+    
   </body>
-
+  
 </html>

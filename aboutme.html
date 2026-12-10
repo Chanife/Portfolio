@@ -7,27 +7,35 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Mijn Portfolio - About me</title>
   </head>
-
+  
   <header>
+
     <h1>
       <img src="images/logo.png" class="logo" />
       My Portfolio
     </h1>
-    <nav>
-      <a href="index.html" class="Home"> Home </a>
-      <a href="aboutme.html" class="Aboutme"> About me </a>
-      <a href="experience.html" class="Experience"> Experience </a>
-    </nav>
-  </header>
 
+    <header class="burger-btn" onclick="toggleMenu()"> ☰ </header>
+
+    <nav id="mobile-nav">
+    <a href="index.html" class="Home">Home</a>
+    <a href="aboutme.html" class="Aboutme">About me</a>
+    <a href="experience.html" class="Experience">Experience</a>
+    </nav>
+
+  </header>
   <body>
 
+    <div class="darklight"> 
+      <button onclick="darklightFunction()"> Dark/Light mode </button>
+    </div>
+    
     <div class="pictures-info">
       <div>
         <img src="images/pictureme2.png" class="pictures-me" />
-      </div>
+    </div>
 
-      <div>
+    <div>
         <p1 class="picture-text">
           My name is Hanife and I'm 16 years old. I was born in Greece
           but my blood is Turkish. I speak English the best and it's
@@ -103,11 +111,13 @@
           <a href="contact.html" class="contact"> Contact Me </a>
         </div>
         <div>
-          <p5> Copyright © 2026 Hanife Chatzi </p6>
+          <p5 id="copyright"> Copyright © 2026 Hanife Chatzi </p6>
         </div>
       </div>
     </footer>
-
+    
+    <script src="aboutme.js"> </script>
+    <script src="all.js"></script>
   </body>
 
-</html>
+  </html>

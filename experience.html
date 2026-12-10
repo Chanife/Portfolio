@@ -2,49 +2,64 @@
 <html lang="en">
   <head>
     <link href="css/styleexperience.css" rel="stylesheet" />
-    <link href="css/styleindex.css" rel="stylesheet" />
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>My Portfolio</title>
   </head>
 
   <body>
-      <header>
-        <h1>
-          <img src="images/logo.png" class="logo" />
-          My Portfolio
-        </h1>
-        <nav>
-          <a href="index.html" class="Home"> Home </a>
-          <a href="aboutme.html" class="Aboutme"> About me </a>
-          <a href="experience.html" class="Experience"> Experience </a>
-        </nav>
-      </header>
 
-      <h2 class="experience-h2"> My experience</h2> 
-      <h3 class="experience-h"> HTML </h3>
-      <p1 class="experience-p"> 
-      My experience with HTML is so far very little. I've been learning how to program 
-      for about 3 months and so far I find it the easiest to work on. Most of the time
-      it's simple what you need to do and how. Sometimes it can get annoying setting
-      all the classes or making multiple divs, but other than that it's no struggle.
-      </p1>
-      <h4 class="experience-h"> CSS </h4>
-      <p2 class="experience-p"> 
-      CSS can sometimes be difficult to work with. Actually most of the time. 
-      When you try something, there's a chance it will completely not look how
-      you want it to when you add something. The solutions can be hard to find sometimes too. 
-      Flexbox is easy to work with if you know what you're doing, but I'm still getting used to it.
-      It's still a bit of a struggle for me, but I can make it work. With the other tags I can work
-      somewhat okay. I enjoy working with CSS because my work will be prettier in the end. 
-      </p2>
-      <h5 class="experience-h"> Working together </h5>
-      <p3 class="experience-p"> 
+  <header>
+
+    <h1>
+      <img src="images/logo.png" class="logo" />
+      My Portfolio
+    </h1>
+
+    <header class="burger-btn" onclick="toggleMenu()"> ☰ </header>
+
+    <nav id="mobile-nav">
+    <a href="index.html" class="Home">Home</a>
+    <a href="aboutme.html" class="Aboutme">About me</a>
+    <a href="experience.html" class="Experience">Experience</a>
+    </nav>
+
+  </header>
+
+    <div class="darklight"> 
+      <button onclick="darklightFunction()"> Dark/Light mode </button>
+    </div>
+
+    <h2 class="experience-h2"> My experience</h2> 
+
+    <h3 class="experience-h"> HTML </h3>
+
+    <p1 class="experience-p"> 
+    My experience with HTML is so far very little. I've been learning how to program 
+    for about 3 months and so far I find it the easiest to work on. Most of the time
+    it's simple what you need to do and how. Sometimes it can get annoying setting
+    all the classes or making multiple divs, but other than that it's no struggle.
+    </p1>
+
+    <h4 class="experience-h"> CSS </h4>
+
+    <p2 class="experience-p"> 
+    CSS can sometimes be difficult to work with. Actually most of the time. 
+    When you try something, there's a chance it will completely not look how
+    you want it to when you add something. The solutions can be hard to find sometimes too. 
+    Flexbox is easy to work with if you know what you're doing, but I'm still getting used to it.
+    It's still a bit of a struggle for me, but I can make it work. With the other tags I can work
+    somewhat okay. I enjoy working with CSS because my work will be prettier in the end. 
+    </p2>
+      
+    <h5 class="experience-h"> Working together </h5>
+
+    <p3 class="experience-p"> 
         Working together with people can either go wrong or go right.
         Sometimes I can be really quiet and just do whatever I'm tasked with,
         or I can take the lead and start a discussion. Everything depends on
         the vibe of the people, but either way I try my best to do my work. 
-      </p3>
+    </p3>
 
     <footer class="index-footer">
       <div class="footer-contact">
@@ -52,10 +67,13 @@
           <a href="contact.html" class="contact"> Contact Me </a>
         </div>
         <div>
-          <p5> Copyright © 2026 Hanife Chatzi </p6>
+          <p5 id="copyright"> Copyright © 2026 Hanife Chatzi </p6>
         </div>
       </div>
     </footer>
-
+    
+    <script src="experience.js"> </script> 
+    <script src="all.js"></script>
+    
   </body>
 </html>
